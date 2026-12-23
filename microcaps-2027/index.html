@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ten microcaps for 2027</title>
+<meta name="description" content="Ten microcap stock ideas for 2027, with charts, risks and simulated odds.">
+<link rel="stylesheet" href="../assets/report/tokens.css">
+<link rel="stylesheet" href="../assets/report/style.css">
+<script src="../assets/report/d3.min.js"></script>
+<script src="../assets/report/dash.js"></script>
+</head>
+<body>
+<div class="r"><div class="r-nav" role="tablist" aria-label="Report pages"><button role="tab" data-go="summary" aria-selected="true">Summary</button><button role="tab" data-go="picks" aria-selected="false">The ten</button><button role="tab" data-go="charts" aria-selected="false">Charts and levels</button><button role="tab" data-go="out" aria-selected="false">Crowd ideas and rejects</button><button role="tab" data-go="evidence" aria-selected="false">What works</button><button role="tab" data-go="odds" aria-selected="false">Odds</button></div>
+<section data-page="summary" id="summary">
+<header><h1 id="title">Ten microcaps for 2027</h1>
+<p class="lede">Electromed, inTEST and Kingstone are my top three. All ten are real businesses with growing sales, not story stocks. But this is a high-variance bet: in my simulation an equal split beats the S&amp;P 500 only <span data-draw="fact" data-source="facts" data-field="value" data-where="key=beat">—</span> of the time, and it pays off through one or two big winners.</p></header>
+<div class="tiles">
+<div class="card tile" id="t-any"><span class="k">Chance one pick gains 50%+</span><b><span data-draw="fact" data-source="facts" data-field="value" data-where="key=any50">—</span></b><span>About <span data-draw="fact" data-source="facts" data-field="value" data-where="key=n50">—</span> of the ten do so in a typical simulated year.</span></div>
+<div class="card tile" id="t-dbl"><span class="k">Chance one doubles</span><b><span data-draw="fact" data-source="facts" data-field="value" data-where="key=any100">—</span></b><span>This is the reason to own a basket, not one name.</span></div>
+<div class="card tile" id="t-half"><span class="k">Chance one falls by half</span><b><span data-draw="fact" data-source="facts" data-field="value" data-where="key=half">—</span></b><span>Expect at least one bad loser.</span></div>
+<div class="card tile" id="t-loss"><span class="k">Chance the basket loses money</span><b><span data-draw="fact" data-source="facts" data-field="value" data-where="key=loss">—</span></b><span>Against <span data-draw="fact" data-source="facts" data-field="value" data-where="key=losss">—</span> for the S&amp;P 500.</span></div>
+</div>
+<div class="card" id="list"><h3>The list, in order of conviction</h3><p class="sub">Analyst targets come from one to three analysts each and usually run high. Weight is my suggested share of the money you set aside for microcaps.</p>
+<div class="wrap"><table data-source="picks" data-row-key="t"><thead><tr><th data-field="name">Stock</th><th data-field="kind">Type</th><th class="n" data-field="price">Price</th><th class="n" data-field="cap">Company value, $M</th><th class="n" data-field="growth">Sales growth</th><th class="n" data-field="pe">Price / next EPS</th><th class="n" data-field="upside">To analyst target</th><th data-field="trend">Chart</th><th class="n" data-field="weight">Weight</th></tr></thead><tbody data-draw="list"></tbody></table></div></div>
+<div class="two">
+<div class="card" id="how"><h3>How to buy these</h3><ul>
+<li>Use limit orders. Most trade only $1M to $4M a day, so a market order can move the price against you.</li>
+<li>Four names are in downtrends or only trying to turn. Consider buying half now and half if the price closes above the level under Charts and levels.</li>
+<li>Avoid adding to a loser that issues a lot of stock. That is the worst-performing type of microcap in the data.</li></ul></div>
+<div class="card" id="wrong"><h3>What would prove me wrong</h3><ul>
+<li>Microcaps keep lagging. The main microcap fund is up <span data-draw="fact" data-source="facts" data-field="value" data-where="key=iwc12">—</span> over a year against <span data-draw="fact" data-source="facts" data-field="value" data-where="key=spy12">—</span> for the S&amp;P 500, and sits <span data-draw="fact" data-source="facts" data-field="value" data-where="key=iwc200">—</span> below its 200-day average.</li>
+<li>Chip spending is cut. inTEST, Richardson and Amtech would fall together.</li>
+<li>Interest rates keep rising, which hurts small companies more than large ones.</li></ul></div></div>
+<p class="sub">This is research, not advice for your situation. Prices are from December 23, 2026, during trading.</p></section>
+<section data-page="picks" id="picks" hidden>
+<div><h2 id="picks-h">The ten, and what could sink each one</h2><p>The line shows the past year. The dashed line is today's 200-day average, a common dividing line between uptrend and downtrend. "Next EPS" is the average forecast for the next fiscal year.</p></div>
+<div class="pg" data-draw="cards" data-source="picks prices"></div></section>
+<section data-page="charts" id="charts" hidden>
+<div><h2 id="ch-h">Good businesses, mixed charts</h2><p>InfuSystem, KVH and Perma-Pipe have the healthiest uptrends. Electromed, inTEST and Richardson are cheaper partly because their charts are still weak.</p></div>
+<div class="card" id="tech"><h3>Levels to watch</h3><p class="sub">A close above "Confirms" says the trend is on your side. A close below "Breaks" says the idea is failing. RSI above 70 means the stock has run hot.</p><div class="wrap"><table data-source="picks" data-row-key="t"><thead><tr><th data-field="name">Stock</th><th data-field="trend">Chart</th><th class="n" data-field="price">Price</th><th class="n" data-field="m50">50-day</th><th class="n" data-field="m200">200-day</th><th class="n" data-field="rsi">RSI</th><th class="n" data-field="offhi">From high</th><th class="n" data-field="confirm">Confirms</th><th class="n" data-field="low">Breaks</th></tr></thead><tbody data-draw="tech"></tbody></table></div></div>
+<div class="card" id="range"><h3>A normal range for each stock in 2027</h3><p class="sub">The bar covers about two years in three. The dot is the average analyst target.</p><div class="lg"><span><i class="c0"></i>Two-in-three range</span><span><i class="c1"></i>Analyst target</span></div><div class="ch dash-skeleton" data-draw="range" data-source="picks"></div><p class="note">Simulated from each stock's own swings, with every pick given the same average return. It shows risk, not which will win.</p></div></section>
+<section data-page="out" id="out" hidden>
+<div><h2 id="out-h">The ideas that looked great until I read the filings</h2><p>I gathered ideas from microcap newsletters, conference pitch lists, a Value Investors Club pitch, fund letters and insider purchases, and ran them beside my own screen. Reddit blocked me, so its views are missing.</p></div>
+<div class="card" id="rejects"><h3>Rejected</h3><div class="wrap"><table data-source="rejects" data-row-key="name"><thead><tr><th data-field="name">Stock</th><th data-field="found">Where it came from</th><th data-field="why">Why it is out</th></tr></thead><tbody data-draw="rejects"></tbody></table></div></div>
+<div class="card" id="bench"><h3>Close calls to revisit</h3><div class="wrap"><table data-source="bench" data-row-key="name"><thead><tr><th data-field="name">Stock</th><th data-field="likes">What I like</th><th data-field="wait">Why I'm waiting</th></tr></thead><tbody data-draw="bench"></tbody></table></div></div>
+<div class="card" id="funnel"><h3>From 1,606 stocks to ten</h3><p class="sub">Stocks left after each step.</p><div class="ch dash-skeleton" data-draw="funnel" data-source="funnel"></div><p class="note">The score narrowed the field; I chose the ten by judgment after the news check, so they are not the ten highest scores. inTEST failed the filter only because its filing data was incomplete. KVH failed because it still loses money, and I overrode that. Guerrilla RF passed only because its share-count data was missing, and it has since sold stock.</p></div></section>
+<section data-page="evidence" id="evidence" hidden>
+<div><h2 id="ev-h">In microcaps, avoiding junk matters more than finding gems</h2><p>I built the screen around what has separated winners from losers among the smallest fifth of US stocks.</p></div>
+<div class="card" id="factors"><h3>Yearly return by type of tiny stock, 2000 to October 2026</h3><p class="sub">Heavy stock issuers and expensive names returned under 2% a year.</p><div class="ch dash-skeleton" data-draw="factors" data-source="factors"></div><p class="note">Paper portfolios before trading costs, which are high in microcaps. Real results would be lower.</p></div>
+<div class="card" id="january"><h3>The January bump is real but fading</h3><p class="sub">How far the smallest tenth of stocks beat the market in an average January, in percentage points.</p><div class="ch dash-skeleton" data-draw="january" data-source="january"></div><p class="note">Since 2010 the smallest stocks won fewer than half of Januaries. I would not rush to buy for it.</p></div></section>
+<section data-page="odds" id="odds" hidden>
+<div><h2 id="od-h">Honest odds: more likely to lag the index than beat it</h2><p>If the picks have no edge, an equal split beats the S&amp;P 500 <span data-draw="fact" data-source="facts" data-field="value" data-where="key=beat0">—</span> of the time. If I give them a 2.5-point yearly edge, half of what small profitable companies have shown on paper, it is <span data-draw="fact" data-source="facts" data-field="value" data-where="key=beat">—</span>. Wild stocks lose ground to their own swings, so a few big winners do the work.</p></div>
+<div class="card" id="sim"><h3>One-year outcomes: the ten against the S&amp;P 500</h3><p class="sub">Share of 20,000 simulated years landing in each range.</p><div class="lg"><span><i class="c0"></i>Ten microcaps, equal split</span><span><i class="c1"></i>S&amp;P 500</span></div><div class="ch dash-skeleton" data-draw="sim" data-source="simhist"></div><p class="note">Simulated by reshuffling 18 months of real daily returns. Nine years in ten gave the ten stocks <span data-draw="fact" data-source="facts" data-field="value" data-where="key=range">—</span>. A true crash is not in that window.</p></div>
+<div class="card" id="limits"><h3>What this can't tell you</h3><ul>
+<li>I did not backtest this exact recipe. A fair test needs the microcaps that have since failed, and free data leaves them out.</li>
+<li>Revenue, profit and share counts come from SEC filings data. Forecasts and targets come from Yahoo and StockAnalysis, often from a single analyst.</li>
+<li>News checks relied partly on summaries and third-party transcripts. Read the latest filing before buying.</li></ul></div></section></div>
+</body>
+</html>
