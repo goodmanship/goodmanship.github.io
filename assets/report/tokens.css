@@ -1,0 +1,29 @@
+:root {
+  color-scheme: light dark;
+  --series-1: light-dark(#257de0, #338ced);
+  --series-2: light-dark(#f47230, #e76624);
+  --series-3: light-dark(#00b894, #00a888);
+  --color-fg: light-dark(#191919, #efefef);
+  --color-fg-muted: light-dark(#666666, #9c9c9c);
+  --color-bg: light-dark(#f7f7f5, #111111);
+  --color-panel: light-dark(#ffffff, #191919);
+  --color-border-line: light-dark(#e2e2df, #303030);
+  --font-anthropic-sans: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-anthropic-serif: Georgia, "Times New Roman", serif;
+  --cds-font-size-caption: 12px;
+  --cds-font-size-body: 14px;
+  --cds-font-size-heading: 17px;
+  --cds-font-weight-medium: 600;
+  --cds-radius: 12px;
+  --cds-pad-lg: 20px;
+  --cds-chart-muted: light-dark(#b4b4b0, #5f5f5f);
+  --cds-chart-grid: light-dark(#ececea, #2a2a2a);
+  --cds-chart-axis: light-dark(#bdbdb9, #555555);
+  --cds-chart-reference: light-dark(#8a8a86, #8a8a8a);
+  --cds-text-secondary: light-dark(#666666, #9c9c9c);
+  --cds-surface-popover: light-dark(#ffffff, #242424);
+  --cds-border: light-dark(#d9d9d6, #3a3a3a);
+  --cds-shadow-popover: 0 4px 16px rgb(0 0 0 / 0.16);
+}
+*, ::before, ::after { box-sizing: border-box; }
+body { margin: 0; padding: clamp(16px, 4vw, 40px); background: var(--color-bg); }
